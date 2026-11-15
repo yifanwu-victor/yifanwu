@@ -44,7 +44,7 @@
   {
     "title": "Active Negative Loss: A Robust Framework for Learning with Noisy Labels",
     "authors": "Xichen Ye*, <strong>Yifan Wu*</strong>, Y. Xu, Xiaoqiang Li, Weizhong Zhang, Yifan Chen",
-    "venue": "Preprint · 2026",
+    "venue": "Neural Networks 2026",
     "paperurl": "https://arxiv.org/abs/2412.02373",
     "codeurl": "https://github.com/xichenye0930/Active-Negative-Loss",
     "teaser": "publications/anl-preprint2026.png"
