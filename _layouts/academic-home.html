@@ -23,7 +23,13 @@
     </article>{% endfor %}</section>
     <section id="educations" tabindex="-1"><h2>Education</h2><dl class="home-timeline">{% for item in site.data.home.education %}<div><dt>{{ item.date }}</dt><dd><strong>{{ item.title }}</strong><br>{{ item.detail }}</dd></div>{% endfor %}</dl></section>
     <section id="internships" tabindex="-1"><h2>Internships</h2><dl class="home-timeline">{% for item in site.data.home.internships %}<div><dt>{{ item.date }}</dt><dd><strong>{{ item.title }}</strong>, {{ item.detail }}</dd></div>{% endfor %}</dl></section>
-    <section id="services" tabindex="-1"><h2>Professional Service</h2><h3>Conference Reviewer</h3><ul>{% for item in site.data.home.reviewing %}<li>{{ item }}</li>{% endfor %}</ul></section>
+    <section id="services" tabindex="-1">
+      <h2>Professional Service</h2>
+      <h3>Conference Reviewer</h3>
+      <ul>{% for item in site.data.home.reviewing %}<li>{{ item }}</li>{% endfor %}</ul>
+      <h3>Journal Reviewer</h3>
+      <ul>{% for item in site.data.home.journal_reviewing %}<li>{{ item }}</li>{% endfor %}</ul>
+    </section>
     <footer class="home-footer">© {{ site.time | date: '%Y' }} {{ site.author.name }}</footer>
   </main>
 </div>
